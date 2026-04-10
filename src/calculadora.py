@@ -1,3 +1,3 @@
 class Calculadora:
-    def suma(self, a, b):
-        return a + b
+    def suma(self, a, b, c=0):
+        return a + b + c
